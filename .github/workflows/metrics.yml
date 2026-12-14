@@ -1,0 +1,34 @@
+# Rebuilds the two metrics images shown in the profile README and saves them in
+# this repository, so the README shows plain files that can't go down.
+# Needs one secret: METRICS_TOKEN (a personal access token, see the setup notes).
+name: Metrics
+
+on:
+  schedule:
+    - cron: "30 18 * * *"   # every day at 00:00 IST
+  workflow_dispatch:         # lets you run it by hand from the Actions tab
+
+permissions:
+  contents: write            # allows the workflow to commit the images
+
+jobs:
+  metrics:
+    runs-on: ubuntu-latest
+    steps:
+      # Overview panel: profile, activity, community and repository numbers
+      - uses: lowlighter/metrics@latest
+        with:
+          filename: github-metrics.svg
+          token: ${{ secrets.METRICS_TOKEN }}
+          base: header, activity, community, repositories, metadata
+          config_timezone: Asia/Kolkata
+
+      # 3D (isometric) contribution calendar for the past year
+      - uses: lowlighter/metrics@latest
+        with:
+          filename: metrics.plugin.isocalendar.fullyear.svg
+          token: ${{ secrets.METRICS_TOKEN }}
+          base: ""
+          plugin_isocalendar: yes
+          plugin_isocalendar_duration: full-year
+          config_timezone: Asia/Kolkata

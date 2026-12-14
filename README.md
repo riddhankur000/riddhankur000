@@ -12,6 +12,13 @@
   </samp>
 </h4>
 
+<p align="center">
+  <img alt="IIT Bombay" src="https://img.shields.io/badge/IIT_Bombay-M.S._by_Research_(CSE)-004B87?style=flat-square&logo=academia&logoColor=white" />
+  <img alt="GATE CS 2025" src="https://img.shields.io/badge/GATE_CS_2025-AIR_475-2ea44f?style=flat-square" />
+  <img alt="Profile views" src="https://komarev.com/ghpvc/?username=riddhankur000&style=flat-square&label=Profile+views&color=0e75b6" />
+  <a href="https://github.com/riddhankur000?tab=followers"><img alt="Followers" src="https://img.shields.io/github/followers/riddhankur000?style=flat-square&label=Followers&color=1e293b" /></a>
+</p>
+
 ---
 
 <h2 align="center">🧠 About Me</h2>
@@ -34,7 +41,15 @@ Always open to learning, exchanging ideas, and collaborating with people who sha
 - 💬 **Counterspeech generation in multi-turn dialogue** @ LCS2, IIT Delhi: built ARJUN, trained with reward-informed learning. *Conditionally accepted at TACL.*
 - 🌏 **Document-level machine translation for Indic languages** @ CFILT, IIT Bombay: an agentic translation pipeline for Hindi, Bengali, Gujarati and Telugu.
 
-**Interests:** efficient training · data selection · optimization · federated learning · NLP
+**Interests**
+
+<p>
+  <img alt="Efficient LLM training" src="https://img.shields.io/badge/Efficient_LLM_Training-1E293B?style=flat-square" />
+  <img alt="Data selection" src="https://img.shields.io/badge/Data_Selection-1E293B?style=flat-square" />
+  <img alt="Optimization" src="https://img.shields.io/badge/Optimization-1E293B?style=flat-square" />
+  <img alt="Federated learning" src="https://img.shields.io/badge/Federated_Learning-1E293B?style=flat-square" />
+  <img alt="NLP" src="https://img.shields.io/badge/NLP-1E293B?style=flat-square" />
+</p>
 
 ---
 
@@ -45,6 +60,17 @@ Always open to learning, exchanging ideas, and collaborating with people who sha
 
 ---
 
+<h2 align="center">🚀 Selected Projects</h2>
+
+| Project | What it is |
+|---|---|
+| [**Token_Signature**](https://github.com/riddhankur000/Token_Signature) | Predicting when chain-of-thought reasoning helps an LLM, from features of its token decoding. *(CS 772)* |
+| [**Training_Dynamics_of_RNN_and_GRU**](https://github.com/riddhankur000/Training_Dynamics_of_RNN_and_GRU) | A PyTorch port of Pascanu's classic *trainingRNNs* code, for studying how RNNs and GRUs train. |
+| [**CS_728_Assignment_1**](https://github.com/riddhankur000/CS_728_Assignment_1) | Word embeddings and named-entity recognition. *(CS 728)* |
+| [**Krishimitra**](https://github.com/riddhankur000/Krishimitra) | A Flask web app that gives Indian farmers clear market prices and transport-cost estimates. |
+
+---
+
 <h2 align="left"><samp><i><b>🛠️ Tech Stack</b></i></samp></h2>
 
 ### Languages
@@ -52,7 +78,13 @@ Always open to learning, exchanging ideas, and collaborating with people who sha
 
 ### ML / AI
 <img src="https://skillicons.dev/icons?i=pytorch,sklearn" />
-🧠 Hugging Face (Transformers, Accelerate), vLLM, NumPy, Pandas, Matplotlib, LangChain
+<br/>
+<img alt="Hugging Face" src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
+<img alt="vLLM" src="https://img.shields.io/badge/vLLM-30A2FF?style=for-the-badge" />
+<img alt="NumPy" src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+<img alt="Pandas" src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+<img alt="Matplotlib" src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge" />
+<img alt="LangChain" src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
 
 ### Web & Systems
 <img src="https://skillicons.dev/icons?i=react,nodejs,express,flask,mongodb,mysql,docker" />
@@ -72,17 +104,19 @@ Always open to learning, exchanging ideas, and collaborating with people who sha
 
 ---
 
-<h3 align="center">🏆 GitHub Trophies</h3>
+<h2 align="center">📊 GitHub Activity</h2>
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=riddhankur000&theme=tokyonight&column=4&row=1" alt="GitHub trophies" />
+  <img src="https://raw.githubusercontent.com/riddhankur000/riddhankur000/main/github-metrics.svg" alt="GitHub metrics" />
 </p>
 
----
+<p align="center">
+  <img src="https://raw.githubusercontent.com/riddhankur000/riddhankur000/main/metrics.plugin.isocalendar.fullyear.svg" alt="Contribution calendar" />
+</p>
 
 <p align="center">
-  <a href="https://github.com/riddhankur000/github-readme-stats"><img align="center" src="https://github-readme-stats-nemesislw.vercel.app//api?username=riddhankur000&count_private=true&show_icons=true&theme=dracula&include_all_commits=true&hide_border=true" alt="Riddhankur's GitHub stats" /></a>
-  <a href="https://github.com/riddhankur000/github-readme-stats"><img align="center" src="https://github-readme-stats-nemesislw.vercel.app//api/top-langs/?username=riddhankur000&layout=compact&hide=css,scss,jupyter%20notebook&theme=dracula&hide_border=true" alt="Top languages" /></a>
+  <a href="https://github.com/riddhankur000?tab=repositories"><img align="center" src="https://github-readme-stats-nemesislw.vercel.app//api?username=riddhankur000&count_private=true&show_icons=true&theme=dracula&include_all_commits=true&hide_border=true" alt="Riddhankur's GitHub stats" /></a>
+  <a href="https://github.com/riddhankur000?tab=repositories"><img align="center" src="https://github-readme-stats-nemesislw.vercel.app//api/top-langs/?username=riddhankur000&layout=compact&hide=css,scss,jupyter%20notebook&theme=dracula&hide_border=true" alt="Top languages" /></a>
 </p>
 
 <p align="center">
